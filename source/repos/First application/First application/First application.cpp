@@ -1,6 +1,8 @@
 ﻿// First application.cpp : Этот файл содержит функцию "main". Здесь начинается и заканчивается выполнение программы.
 //
 
+// тестовое изменение для Git - 28.09.25
+
 #include <iostream>
 #include <windows.h>
 #include <limits> //для очистки буфера
